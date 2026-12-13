@@ -42,6 +42,6 @@ its a 4 layer board with the stack up
 <img width="380" height="286" alt="image" src="https://github.com/user-attachments/assets/4b13d3c3-4352-4b95-96a2-d553c5cbc56b" />
 <img width="322" height="170" alt="image" src="https://github.com/user-attachments/assets/279d6f8c-9808-4213-8dcf-83cfbe4ae841" />
 
-# What i wull do next
+# What i will do next
 
 Finish the repo
