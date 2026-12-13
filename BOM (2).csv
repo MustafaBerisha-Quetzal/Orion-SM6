@@ -1,0 +1,17 @@
+﻿No.,Quantity,Comment,Designator,Footprint,Value,Manufacturer Part,Manufacturer,Supplier Part,Supplier,LCSC Link
+1,1,4.7uF,C1,C0805,4.7uF,CL21A475KAQNNNE,SAMSUNG(三星),C1779,LCSC,https://www.lcsc.com/product-detail/C1779.html
+2,2,10uF,"C2,C10",C0603,10uF,CL10A106KP8NNNC,SAMSUNG(三星),C19702,LCSC,https://www.lcsc.com/product-detail/C19702.html
+3,6,100nF,"C3,C5,C6,C7,C8,C11",C0402,100nF,CL05B104KO5NNNC,SAMSUNG(三星),C1525,LCSC,https://www.lcsc.com/product-detail/C1525.html
+4,2,18pF,"C4,C9",C0603,18pF,CL10C180JB8NNNC,SAMSUNG(三星),C1647,LCSC,https://www.lcsc.com/product-detail/C1647.html
+5,4,2.54-1*10,"H1,H2,H3,H4",HDR-TH_10P-P2.54-V-M,,2.54-1*10,ZHOURI(洲日),C5156617,LCSC,https://www.lcsc.com/product-detail/C5156617.html
+6,2,5.1kΩ,"R1,R2",R0402,5.1kΩ,ERJ2RKF512X,PANASONIC(松下),C400635,LCSC,https://www.lcsc.com/product-detail/C400635.html
+7,1,1kΩ,R3,R0402,1kΩ,0402WGF1001TCE,UNI-ROYAL(厚声),C11702,LCSC,https://www.lcsc.com/product-detail/C11702.html
+8,1,10kΩ,R4,R0402,10kΩ,0402WGF1002TCE,UNI-ROYAL(厚声),C25744,LCSC,https://www.lcsc.com/product-detail/C25744.html
+9,2,22Ω,"R5,R6",R0402,22Ω,0402WGF220JTCE,UNI-ROYAL(厚声),C25092,LCSC,https://www.lcsc.com/product-detail/C25092.html
+10,2,TS-1088-AR02016,"SW1,SW2",SW-SMD_L3.9-W3.0-P4.45,,TS-1088-AR02016,XUNPU(讯普),C720477,LCSC,https://www.lcsc.com/product-detail/C720477.html
+11,1,TPS62203DBVR,U1,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,,TPS62203DBVR,TI(德州仪器),C9051,LCSC,https://www.lcsc.com/product-detail/C9051.html
+12,1,STM32F405RGT6,U2,LQFP-64_L10.0-W10.0-P0.50-LS12.0-BL,,STM32F405RGT6,ST(意法半导体),C15742,LCSC,https://www.lcsc.com/product-detail/C15742.html
+13,1,10uH,U3,IND-SMD_L1.6-W1.0,,MLZ1608M100WT000,TDK,C76798,LCSC,https://www.lcsc.com/product-detail/C76798.html
+14,2,2.2uF,"U4,U5",C0402,,CL05A225MP5NNNC,SAMSUNG(三星),C107370,LCSC,https://www.lcsc.com/product-detail/C107370.html
+15,1,USB4085-GF-A,USB1,USC-C-SMD_USB4085-GF-A,,USB4085-GF-A,GCT,C7095263,LCSC,https://www.lcsc.com/product-detail/C7095263.html
+16,1,8MHz 12pF crystal,X1,CRYSTAL-SMD_L3.2-W2.5-1,,3225 8M 12PF 10PPM,SOSET,C5181478,LCSC,https://www.lcsc.com/product-detail/C5181478.html
