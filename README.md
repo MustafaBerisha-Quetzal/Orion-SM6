@@ -20,7 +20,7 @@ Orion sm6 is an developer board based of an STM32 chip.
 2. Fabricate it via a PCB company, or your own CNC machine.
 3. Buy all modules/component's.
 4. Solder It all together one by one.
-5. download firmware files in Firmware folder of the repo.
+5. download or make firmware.
 6. flash it via SWD pins(only for the main firmware, after that you can do your code via USB C)
 7. Finish.
 
