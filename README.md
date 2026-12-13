@@ -29,3 +29,9 @@ Orion sm6 is an developer board based of an STM32 chip.
 <img width="578" height="412" alt="screenshot of schematic" src="https://github.com/user-attachments/assets/bd5ebdf4-be2a-4b62-9a89-1340fe85e7ef" />
 
 [SCH.pdf](https://github.com/user-attachments/files/36283085/747ace57-1861-4221-b3ef-a4007d928556.pdf)
+
+
+
+
+# 3D view
+https://cad.onshape.com/documents/0db0122a29ab0c886a53066b/w/a6b609ac2386019e0f87a357/e/0736ec0156aa738e0fc32ed3
