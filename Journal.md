@@ -24,3 +24,24 @@ It looks like an flash USB stick lol.
 
 I will finish the pcb!
 
+## Developer log two (2026-12-13)
+
+# What i did:
+
+## Fully finished the PCB
+i finished the pcb!
+
+its a 4 layer board with the stack up
+
+1. Signal
+2. GND
+3. VCC
+4. Signal
+
+<img width="428" height="257" alt="image" src="https://github.com/user-attachments/assets/89fdfddb-1c72-464a-b275-2ac8db7b4e84" />
+<img width="380" height="286" alt="image" src="https://github.com/user-attachments/assets/4b13d3c3-4352-4b95-96a2-d553c5cbc56b" />
+<img width="322" height="170" alt="image" src="https://github.com/user-attachments/assets/279d6f8c-9808-4213-8dcf-83cfbe4ae841" />
+
+# What i wull do next
+
+Finish the repo
