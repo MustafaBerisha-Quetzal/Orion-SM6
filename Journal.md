@@ -24,6 +24,10 @@ It looks like an flash USB stick lol.
 
 I will finish the pcb!
 
+#lapse: 
+https://lapse.hackclub.com/timelapse/bUuXADoBuT2u
+https://lapse.hackclub.com/timelapse/cBuWV_INBr2U
+
 ## Developer log two (2026-12-13)
 
 # What i did:
@@ -45,8 +49,13 @@ its a 4 layer board with the stack up
 # What i will do next
 
 Finish the repo
-
-
+ # lapse links: 
+ https://lapse.hackclub.com/timelapse/5aN63kzYyrAP
+ https://lapse.hackclub.com/timelapse/ytjAlOiiS76A
+ https://lapse.hackclub.com/timelapse/828M8PpIQjfR
+ https://lapse.hackclub.com/timelapse/A1FI_RiAiNlF
+ https://lapse.hackclub.com/timelapse/xvK8WDXzYTaX
+ 
 ## Developer log three (2026-12-13)
 
 # What i did
@@ -62,3 +71,5 @@ finished the Repo!
 # Last note:
 
 Thank you for reading my devlogs! this was really fun to make
+
+also the lapse links aren't in order sadly
