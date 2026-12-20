@@ -24,7 +24,7 @@ It looks like an flash USB stick lol.
 
 I will finish the pcb!
 
-#lapse: 
+# lapse: 
 https://lapse.hackclub.com/timelapse/bUuXADoBuT2u
 https://lapse.hackclub.com/timelapse/cBuWV_INBr2U
 
